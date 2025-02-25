@@ -17,7 +17,7 @@
             <div class="logo">
                 <img src="../ritz_clothing/Images/logo.png" alt="Logo">
             </div>
-            <div class="heading">RITZ CLOTHING</div>
+            <div class="heading">RITZ CLOTHINGG</div>
         </div>
         <!-- Hamburger Icon -->
         <div class="mobileMenu" display="none">
