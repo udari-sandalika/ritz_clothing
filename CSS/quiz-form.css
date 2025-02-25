@@ -1,0 +1,142 @@
+:root {
+    --gold: #CD8B30;
+    --white-color: #fff;
+    --dark-blue: #242F71;
+    --black: #000;
+    --login-box-blue: #FFFFFF1A;
+ }
+ 
+/* Form Styles */
+.form-container {
+    width: 100%;
+    max-width: 1200px; /* Set a maximum width for large screens */
+    margin: 120px auto;
+    background: var(--login-box-blue);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    text-align: left;
+    position: relative;
+    margin-bottom: 100px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--gold);
+    font-size: 28px;
+}
+
+.form-container p#timer {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.form-container div {
+    margin-bottom: 15px;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 16px;
+    color: var(--black);
+}
+
+.form-container input[type="radio"] {
+    margin-right: 10px;
+}
+
+.form-container input[type="submit"]{
+    width: 100%;
+    padding: 12px;
+    background-color: var(--gold);
+    border: none;
+    color: var(--white-color);
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-container input[type="submit"]:hover {
+    background-color: var(--dark-blue);
+}
+
+.submit-btn {
+    display: flex; /* Use flexbox to align buttons on the same line */
+    justify-content: center; /* Center the buttons horizontally */
+    gap: 10px; /* Add space between the buttons */
+    margin-top: 20px;
+}
+
+.submit-btn input {
+    padding: 10px 20px;
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.submit-btn input:hover {
+    background-color: var(--gold);
+}
+
+.correct-answer {
+    color: rgb(175, 236, 84);
+}
+.wrong-answer {
+    color: red;
+}
+.highlight {
+    font-weight: bold;
+}
+.correct-answer { font-weight: bold; }
+.wrong-answer { color: red; }
+.correct-response {  color: rgb(175, 236, 84); }
+.incorrect-response { color: red; }
+.result-container { margin-top: 20px; }
+.question { margin-bottom: 20px; }
+.your-answer { font-weight: bold; }
+
+/* Mobile View Styles */
+@media (max-width: 768px) {
+    .form-container {
+        margin-top: 120px;
+        padding: 15px; /* Reduce padding on smaller screens */
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-bottom: 50px;
+    }
+
+    .form-container h2 {
+        font-size: 24px; /* Decrease heading font size */
+        margin-bottom: 15px;
+    }
+
+    .form-container p#timer {
+        font-size: 16px; /* Decrease timer font size */
+    }
+
+    .form-container label {
+        font-size: 14px; /* Smaller font size for labels */
+    }
+
+    .form-container input[type="submit"] {
+        font-size: 16px; /* Adjust button font size */
+        padding: 10px; /* Reduce button padding */
+    }
+
+    .submit-btn {
+        flex-direction: column; /* Stack buttons vertically */
+        gap: 10px;
+    }
+
+    .submit-btn input {
+        width: 100%; /* Make buttons full-width on mobile */
+    }
+}

@@ -1,0 +1,240 @@
+:root {
+    --gold: #CD8B30;
+    --white-color: #fff;
+    --dark-blue: #242F71;
+    --black: #000;
+    --login-box-blue: #FFFFFF1A;
+}
+
+.container{
+    margin-top: 100px;
+}
+
+h1 {
+    color: var(--white-color);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Style for the table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    margin-left:5px;
+    margin-top: 10px;
+}
+
+table thead {
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+table tbody {
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    font-weight: bold;
+    font-size: 0.7rem;
+}
+
+table th, table td {
+    padding: 10px 10px;
+    border: 1px solid var(--gold);
+    text-align:center;
+}
+
+table th {
+    background-color: var(--dark-blue);
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+table tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+table tr:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Style for buttons in the table */
+.btn {
+    padding: 8px 12px;
+    background-color: var(--gold);
+    color: var(--white-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.edit-btn, .info-button {
+    background-color: #34c759; /* Light green for edit */
+    margin-bottom: 5px;
+}
+
+.edit-btn:hover {
+    background-color: #28a745; /* Darker green on hover */
+    color: var(--dark-blue);
+}
+
+.delete-btn {
+    background-color: #ff3b30; /* Red for delete */
+}
+
+.delete-btn:hover {
+    background-color: #e60000; /* Darker red on hover */
+    color: var(--dark-blue);
+}
+
+.feedback-btn {
+    background-color: #f169ef; /* Red for delete */
+}
+
+.feedback-btn:hover {
+    background-color: #e600db; /* Darker red on hover */
+    color: var(--dark-blue);
+}
+
+/* For the new employee button */
+.new-employee-btn {
+    padding: 10px 20px;
+    background-color: var(--gold);
+    color: var(--dark-blue);
+    border: none;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-bottom: 15px;
+    margin-left: 10px;
+}
+
+.new-employee-btn:hover {
+    background-color: var(--white-color);
+    color: var(--dark-blue);
+}
+
+.filter-section {
+    display: flex;
+    align-items: center; /* Align items vertically centered */
+    justify-content: space-between; /* Distribute space between elements */
+    margin-bottom: 15px;
+    margin-left: 5px;
+}
+
+.filter-form {
+    display: flex;
+    align-items: center; /* Vertically center the form elements */
+    justify-content: center; /* Distribute space between elements */
+    margin-right: 12px;
+}
+
+.filter-form label {
+    margin: 0 10px; /* Adjust the spacing around the label */
+    color: var(--gold); /* Make label color consistent */
+}
+
+.filter-form select,
+.filter-form input {
+    padding: 8px;
+    font-size: 0.9rem;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    background-color: var(--white-color);
+    color: var(--dark-blue);
+    width: auto; /* Ensure that the input field width is appropriate */
+    margin-right: 8px;
+}
+
+.filter-form input{
+    margin-right:15px;
+}
+
+.filter-button{
+    gap: 2px;  
+}
+
+.search-btn,
+.clear-btn {
+    padding: 8px 12px;
+    background-color: var(--gold);
+    color: var(--white-color);
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+.search-btn:hover, .clear-btn:hover {
+    background-color: var(--white-color); /* White color on hover */
+    color: var(--dark-blue);
+}
+
+.action-btn {
+    padding: 5px 10px;
+    color: white;
+    background-color: var(--dark-blue);
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+
+.action-btn:hover {
+    opacity: 0.8;
+    color: var(--dark-blue);
+}
+
+.delete-btn {
+    background-color: red;
+}
+
+.edit-btn{
+    background-color: green;
+}
+
+.disable-btn{
+    background-color: orange;
+}
+
+.enable-btn{
+    background-color: rgb(119, 26, 119);
+}
+
+.cancel-btn{
+    background-color: rgb(48, 112, 239);
+}
+
+.feedback-btn {
+    background-color: #f169ef; /* Red for delete */
+}
+
+/* Responsive Table */
+@media (max-width: 768px) {
+    table thead {
+        display: none;
+    }
+
+    table, table tbody, table tr, table td {
+        display: block;
+        width: 100%;
+    }
+
+    table tr {
+        margin-bottom: 15px;
+    }
+
+    table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: calc(50% - 10px);
+        font-weight: bold;
+        text-align: left;
+    }
+}

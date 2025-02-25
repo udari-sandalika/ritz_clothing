@@ -1,0 +1,160 @@
+:root {
+   --gold: #CD8B30;
+   --white-color: #fff;
+   --dark-blue: #242F71;
+   --black: #000;
+   --login-box-blue: #FFFFFF1A;
+}
+
+.form-container {
+    max-width: 700px;
+    padding: 20px;
+    background-color: var(--login-box-blue);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    margin-top: 150px; /* Adjust this to push the form below the header (set according to header height) */
+    margin-bottom: 10px;
+}
+
+.form-container h2 {
+    text-align: center;
+}
+.form-container label {
+    display: block;
+    margin: 15px 0 5px;
+}
+.form-container input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.rating label {
+    display: inline-block;
+    width: 40px; /* Adjust width and height */
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%; /* Make it circular */
+    border: 2px solid var(--dark-blue); /* Customize border color */
+    background-color: white;
+    color: var(--dark-blue); /* Text color */
+    font-weight: bold;
+    cursor: pointer; /* Adjust space between radio buttons */
+}
+
+.rating label:hover {
+    background-color: var(--gold); /* Optional: hover effect */
+    color: white;
+}
+
+.rating input[type="radio"] {
+    display: none; /* Hide the default radio button */
+}
+
+.rating input[type="radio"]:checked + label {
+    background-color: var(--gold); /* Change background color when selected */
+    color: white; /* Change text color when selected */
+    border-color: var(--gold);
+}
+
+.rating span {
+    flex-basis: 15%; /* Allocate space for the labels like Strongly Disagree */
+    color: var(--gold);
+}
+
+.scale-label {
+    flex-basis: 10%; /* Adjust the width for each radio button */
+    text-align: center;
+}
+
+.submit-btn {
+    display: flex; /* Use flexbox to align buttons on the same line */
+    justify-content: center; /* Center the buttons horizontally */
+    gap: 10px; /* Add space between the buttons */
+    margin-top: 20px;
+}
+.submit-btn input {
+    padding: 10px 20px;
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-btn input:hover {
+    background-color: var(--gold);
+}
+
+.form-container p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: var(--gold);
+}
+
+.back-home {
+    font-size: 18px;
+}
+
+.back-home a {
+    color: var(--dark-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-home a:hover {
+    color: var(--gold);
+}
+
+.thank-you-msg {
+    margin-bottom: 20px;
+}
+
+/* Mobile View Styles */
+@media (max-width: 768px) {
+    .form-container {
+        max-width: 90%; /* Reduce width on mobile */
+        padding: 15px; /* Smaller padding for mobile */
+        margin-top: 110px; /* Adjust spacing from the top */
+        margin-bottom: 50px;
+    }
+
+    .form-container h2 {
+        font-size: 20px; /* Smaller font for header */
+        margin-bottom: 15px;
+    }
+
+    .form-container label {
+        font-size: 14px; /* Smaller font for labels */
+        margin: 10px 0 5px;
+    }
+
+    .form-container input, select, textarea {
+        padding: 8px; /* Smaller padding for inputs */
+        font-size: 14px; /* Smaller font for inputs */
+    }
+
+    .rating label {
+        width: 30px; /* Smaller rating buttons */
+        height: 30px;
+        line-height: 30px;
+        font-size: 12px; /* Smaller text inside rating */
+    }
+
+    .submit-btn input {
+        padding: 8px 16px; /* Adjust padding */
+        font-size: 14px; /* Smaller font for submit button */
+    }
+
+    .form-container p {
+        font-size: 16px; /* Adjust font size for paragraphs */
+    }
+
+    .rating span {
+        flex-basis: 15%; /* Allocate space for the labels like Strongly Disagree */
+        color: var(--gold);
+        font-size: 10px;
+    }
+}

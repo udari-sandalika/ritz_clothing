@@ -1,0 +1,152 @@
+:root {
+    --gold: #CD8B30;
+    --white-color: #fff;
+    --dark-blue: #242F71;
+    --black: #000;
+}
+
+* {
+    font-family: 'Open Sans', sans-serif;
+    transition: .2s linear;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--dark-blue);
+    color: var(--white-color);
+    margin: 0;
+    overflow: hidden;
+}
+
+header {
+    width: 100%;
+    background: var(--dark-blue);
+    border-bottom: 2px solid var(--gold);
+    z-index: 10;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.navbar {
+    width: calc(100% - 40px); 
+    height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 150px; 
+    width: 150px;
+    margin-top: 10px;
+}
+
+.heading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--gold);
+    margin-left: 10px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+ul.links {
+    display: flex;
+    margin-left: auto;
+}
+
+ul.links li {
+    margin-left: 20px;
+    list-style: none;
+    position: relative;
+}
+
+ul.links li a {
+    text-decoration: none;
+    color: var(--gold);
+    font-size: 1rem;
+}
+
+ul.links li a:hover {
+    color: var(--white-color);
+}
+
+.slideshow-container {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1.5s;
+}
+
+/* Add these styles to your welcome.css file */
+
+.content {
+    position: absolute; /* Position it absolutely to the page */
+    top: 50%; /* Move it down 50% from the top */
+    left: 50%; /* Move it right 50% from the left */
+    transform: translate(-50%, -50%); /* Center it exactly in the middle */
+    text-align: center; /* Center text within the content div */
+    z-index: 1; /* Ensure it appears above the slideshow */
+    color: var(--white-color); /* Ensure the text color is white */
+}
+
+.content h1 {
+    margin-bottom: 20px; /* Add some spacing below the heading */
+    color: #CD8B30;
+    text-shadow:
+    -3px -3px 0px black,   /* Top left shadow */
+     3px -3px 0px black,   /* Top right shadow */
+    -3px  3px 0px black,   /* Bottom left shadow */
+     3px  3px 0px black;   /* Bottom right shadow */
+}
+
+.content .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--gold); /* Button background color */
+    color: var(--white-color); /* Button text color */
+    border: 5px solid va(--dark-blue); /* Border width and color */
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.content .btn:hover {
+    background-color: var(--white-color); /* Hover effect for the button */
+    color: var(--gold); /* Inverse colors on hover */
+}
+
+

@@ -1,0 +1,144 @@
+:root {
+    --gold: #CD8B30;
+    --white-color: #fff;
+    --dark-blue: #242F71;
+    --black: #000;
+    --login-box-blue: #FFFFFF1A;
+}
+/* Container for the layout */
+.container {
+    display: flex;
+    width: 100%;
+    margin-top: 100px;
+}
+
+h1 {
+    color: var(--gold);
+    text-align: center;
+}
+
+/* Sidebar */
+.sidebar {
+    margin-top: 100px;
+    width: 30%; /* Adjust width as needed */
+    background-color: var(--login-box-blue);
+    padding: 20px;
+    position: fixed; /* Fix the sidebar in place */
+    top: 0; /* Position it from the top of the viewport */
+    left: 0; /* Position it from the left of the viewport */
+    height: 100vh; /* Make it span the full height of the viewport */
+    overflow-y: auto; /* Add scrolling for the sidebar if content exceeds the viewport height */
+    border-right: 2px solid var(--gold);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 20px;
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+}
+
+.sidebar ul li a {
+    color: var(--gold);
+    text-decoration: none;
+    font-size: 18px;
+    display: block;
+}
+
+.sidebar ul li a:hover {
+    color: var(--white-color);
+}
+
+/* Form Container */
+.form-container {
+    margin-left: 530px;
+    margin-top: 20px;
+    width: 60%;
+    padding: 20px;
+    background-color: var(--login-box-blue);
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 50px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form Group Styling */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+.form-container input, select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid var(--gold);
+    border-radius: 5px;
+    background-color: var(--white-color);
+    color: var(--dark-blue);
+}
+
+.submit-btn {
+    display: flex; /* Use flexbox to align buttons on the same line */
+    justify-content: center; /* Center the buttons horizontally */
+    gap: 10px; /* Add space between the buttons */
+    margin-top: 20px;
+}
+
+.submit-btn input {
+    padding: 10px 20px;
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.submit-btn input:hover {
+    background-color: var(--gold);
+}
+
+/* Hide dropdown content by default */
+.dropdown-content {
+    display: none;
+    list-style-type: none;
+    padding-left: 20px;
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+.dropdown-content li {
+    margin-bottom: 10px;
+}
+
+.dropdown-content li a {
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-content li a:hover {
+    text-decoration: underline;
+}
+
+/* For showing the dropdown on click */
+.show {
+    display: block;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+}

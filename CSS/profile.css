@@ -1,0 +1,264 @@
+:root {
+    --gold: #CD8B30;
+    --white-color: #fff;
+    --dark-blue: #242F71;
+    --black: #000;
+    --login-box-blue: #FFFFFF1A;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px; /* Set a maximum width for large screens */
+    margin: 120px auto;
+    background: var(--login-box-blue);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+    text-align: left;
+    position: relative;
+}
+
+section{
+    margin-left: 30px;
+    border-bottom: 2px solid var(--gold);
+}
+
+.user-details-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.profile-picture {
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.profile-picture img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 5px;
+    border: 3px solid var(--dark-blue); /* Border around the profile picture */
+}
+
+.upload-input {
+    display: none; /* Hide the file input */
+}
+
+.button-container {
+    margin-top: -100px;
+    display: flex; /* Use flexbox to align items */
+    gap: 10px; /* Space between the buttons */
+    align-items: center; /* Center items vertically */
+}
+
+.button-container .upload-label, .button-container .save-btn{
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.button-container .upload-label:hover, .button-container .save-btn:hover{
+    background-color: var(--gold);
+}
+
+.remove-btn{
+    margin-top: -400px;
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.remove-btn:hover{
+    background-color: var(--gold);
+}
+
+@keyframes shine {
+    0% {
+        box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 255, 255, 1);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+    }
+}
+
+.save-btn {
+    transition: transform 0.2s ease, box-shadow 0.5s ease;
+}
+
+.save-btn.active {
+    animation: shine 1s infinite;
+    transform: scale(1.05); /* Slightly enlarge the button */
+}
+
+form {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input, form select, form textarea {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.edit-btn, .save-btn{
+    background-color: var(--dark-blue);
+    color: var(--white-color);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.edit-btn:hover, .save-btn:hover{
+    background-color: var(--gold);
+}
+.input-edit-wrapper {
+    display: flex;
+    align-items: center; /* Align the input and button vertically */
+    gap: 10px; /* Space between the input and button */
+}
+
+.display-name-input {
+    width: 60%; /* Adjust the width of the input as needed */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* General Styles for Section Titles with Dropdown Icons */
+.dropdown-btn {
+    background-color: transparent; /* Remove background color */
+    border: none; /* Remove borders */
+    display: block;
+    width: 100%;
+    text-align: left; /* Align text to the left */
+    padding: 10px 0; /* Adjust padding if necessary */
+    color: var(--dark-blue); /* Keep text color */
+    cursor: pointer;
+}
+
+.dropdown-btn h2,h3 {
+    font-size: 24px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--white-color);
+}
+
+.dropdown-btn:hover {
+    background-color: transparent; /* Ensure background stays transparent on hover */
+}
+
+.dropdown-btn:focus {
+    outline: none; /* Remove focus outline */
+}
+.dropdown-btn i {
+    transition: transform 0.3s ease;
+    margin-right: 600px;
+}
+
+/* Rotate the icon when dropdown is active */
+.dropdown-content.show ~ .dropdown-btn i {
+    transform: rotate(180deg);
+}
+
+.dropdown-content {
+    display: none;
+    margin-left: 30px;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease;
+}
+
+.dropdown-content.show {
+    display: block;
+    max-height: 1000px;
+}
+
+.profile-picture .display_name{
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+    color: var(--gold);
+}
+
+.training-sessions-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.training-sessions-list li {
+    padding: 10px;
+    margin: 5px 0;
+    color: rgb(94, 233, 94); 
+}
+
+.training-sessions-list li.participated,
+.training-sessions-list li h3 {
+    background-color: transparent; /* No background color for participated sessions */
+    color: rgb(94, 233, 94); /* Set text color for participated sessions */
+}
+
+.tick {
+    color: rgb(94, 233, 94); /* Green tick mark */
+    margin-left: 5px; /* Space between text and tick */
+}
+
+.link{
+    color: var(--gold);
+}
+
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+    .user-details-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .profile-picture {
+        margin-bottom: 20px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .container{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}

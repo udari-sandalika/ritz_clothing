@@ -1,0 +1,345 @@
+:root {
+   --gold: #CD8B30;
+   --white-color: #fff;
+   --dark-blue: #242F71;
+   --black: #000;
+   --login-box-blue: #FFFFFF1A;
+}
+
+.training-box {
+    width: 300px;
+    height: 300px;
+    margin-top: 112px;
+    background-color: #2e3977;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.training-box a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+.training-content {
+    padding: 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.training-box:hover {
+    transform: scale(1.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.training-box:hover h2 {
+    color: #e09a37;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 70%;
+    gap: 10px;
+    height: 90vh;
+    padding: 50px;
+    align-items: center;
+    margin-top: 100px;
+}
+ 
+.products-container .product {
+    background-color: #2e3977;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: 18px;
+    width: 250px;
+    height: 250px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.products-container .product:hover {
+    cursor: grab;
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+.products-container .product h3 {
+    font-size: 1rem;
+    color: #ffffff;
+    margin: 10px;
+}
+
+.products-container .product:hover h3 {
+    color: var(--gold);
+}
+
+/* Styles for the buttons inside the preview section */
+.products-preview .preview .buttons {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* Modified to apply styles to both <a> and <button> elements */
+.products-preview .preview .buttons a,
+.products-preview .preview .buttons button {
+    flex: 1 1 16rem;
+    padding: 1rem;
+    font-size: 1rem;
+    border: .1rem solid #444;
+    text-align: center;
+}
+
+/* Apply styles to specific buttons */
+.products-preview .preview .buttons a.feedback, 
+.products-preview .preview .buttons a.register, 
+.products-preview .preview .buttons button.watch-video, 
+.products-preview .preview .buttons button.attempt-quiz {
+    background: var(--dark-blue);
+    color: #fff;
+}
+
+.products-preview .preview .buttons a.register:hover, 
+.products-preview .preview .buttons a.feedback:hover, 
+.products-preview .preview .buttons button.watch-video:hover, 
+.products-preview .preview .buttons button.attempt-quiz:hover {
+    background: var(--gold);
+    color: #fff;
+}
+
+.products-preview {
+    position: fixed;
+    top: 0; left: 0;
+    min-height: 100vh;
+    width: 100%;
+    margin-top: 50px;
+    background: rgba(0, 0, 0, .8);
+    display: none;
+    align-items: center;
+    justify-content: center;
+}
+
+.products-preview .preview {
+    display: none;
+    padding: 2rem;
+    text-align: center;
+    background: #fff;
+    position: relative;
+    margin: 2rem;
+    width: 40rem;
+}
+
+.products-preview .preview.active {
+    display: inline-block;
+}
+
+.products-preview .preview img {
+    height: 30rem;
+}
+
+.products-preview .preview .fa-times {
+    position: absolute;
+    right: 1.5rem;
+    cursor: pointer;
+    color: #444;
+    font-size: 2rem;
+}
+
+.products-preview .preview .fa-times:hover {
+    transform: rotate(90deg);
+}
+
+.products-preview .preview h3 {
+    color: #444;
+    font-size: 2rem;
+}
+
+.products-preview .preview h2 {
+    color: #444;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.products-preview .preview p,
+.products-preview .preview ul {
+    font-size: 1rem;
+    color: #777;
+    text-align: left;
+}
+
+.products-preview .preview .price {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.products-preview .preview .price th,
+.products-preview .preview .price td {
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+    color: var(--black);
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.products-preview .preview .price th {
+    background-color: #004476;
+    color: white;
+}
+
+.products-preview .preview .price tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.products-preview .preview .price tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Modal styles */
+.modal {
+    z-index: 1;
+    display: none;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 10px;
+    border: 1px solid #888;
+    width: 600px;
+    position: relative;
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Media Queries for Mobile Responsiveness */
+@media (max-width: 768px) {
+    .training-box {
+        width: 90%; /* Full width on mobile */
+        height: auto; /* Adjust height */
+        margin-top: 50px; /* Adjust margin */
+        margin-left: 5px;
+        margin-right: 15px
+    }
+
+    .products-container {
+        grid-template-columns: repeat(2, 1fr); /* Two columns on mobile */
+        margin-top: 50px; /* Adjust margin */
+        margin-left: -50px;
+        margin-right: 20px;
+    }
+
+    .products-container .product {
+        width: 150px; /* Full width for products */
+        height: 150px; /* Adjust height */
+    }
+
+    .products-preview {
+        position: fixed;
+        min-height: 80vh; /* Reduce height */
+        width: 100%; /* Reduce width */
+        margin-top: 50px;
+        background: rgba(0, 0, 0, 0.85);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        margin-top: 100px;
+    }
+
+    .products-preview .preview {
+        width: 90%; /* Reduce width */
+        padding: 1.5rem; /* Adjust padding */
+        text-align: center;
+        background: #fff;
+        margin: 1rem; /* Adjust margin */
+    }
+
+    .products-preview .preview h3 {
+        color: #444;
+        font-size: 1.5rem; /* Smaller font size */
+    }
+
+    .products-preview .preview h2 {
+        color: #444;
+        font-size: 0.9rem; /* Smaller font size */
+        text-align: center;
+    }
+
+    .products-preview .preview p,
+    .products-preview .preview ul {
+        font-size: 0.8rem; /* Smaller font size */
+        color: #777;
+        text-align: left;
+    }
+
+    .products-preview .preview .price th,
+    .products-preview .preview .price td {
+        font-size: 0.9rem; /* Smaller font size */
+        padding: 8px; /* Reduce padding */
+    }
+
+    .modal-content {
+        width: 600px; /* Full width for modal on mobile */
+        align-items: center;
+        top: 100px;
+    }
+
+    .products-preview .preview .buttons {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; /* Distribute buttons evenly */
+        gap: 0.5rem; /* Optional: adds space between buttons */
+        width: auto; /* Allow container to grow based on button size */
+        height: auto;
+        padding: 0.5rem; /* Optional: add padding */
+    }
+    
+    .products-preview .preview .buttons a,
+    .products-preview .preview .buttons button {
+        font-size: 0.9rem;
+        padding: 0.5rem 1rem; /* Adjust padding for button size */
+        flex: 1; /* Optional: make buttons grow to fill row evenly */
+    }
+}

@@ -1,0 +1,100 @@
+/* Default desktop styling remains unchanged */
+
+.contact-us {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 50px;
+    margin-top: 30px;
+    height: 750px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+    max-width: 50%;
+}
+
+.content h1 {
+    font-size: 48px;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.content h1 span {
+    color: var(--gold);
+}
+
+.content p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--btn-color);
+    color: var(--gold);
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(white);
+    cursor: pointer;
+}
+
+.image-container {
+    top: 500px;
+    max-width: 45%;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease-in-out;
+}
+
+.image-container:hover img {
+    transform: scale(1.1);
+}
+
+/* Mobile responsiveness adjustments */
+@media (max-width: 768px) {
+    .contact-us {
+        flex-direction: column; /* Stack items vertically */
+        padding: 50px 20px; /* Reduce padding for smaller screens */
+        height: auto; /* Allow height to adjust based on content */
+    }
+
+    .content {
+        max-width: 100%; /* Make content take full width on mobile */
+        text-align: center; /* Center text for better readability */
+    }
+
+    .content h1 {
+        font-size: 32px; /* Adjust heading font size for mobile */
+    }
+
+    .content p {
+        font-size: 14px; /* Slightly smaller paragraph font */
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        padding: 12px 25px; /* Smaller button padding on mobile */
+        font-size: 14px; /* Adjust button font size */
+    }
+
+    .image-container {
+        max-width: 100%; /* Image container takes full width on mobile */
+        margin-top: 20px; /* Space between content and image */
+    }
+}
